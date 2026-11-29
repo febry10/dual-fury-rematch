@@ -1,9 +1,13 @@
 # Dual Fury: Rematch
 
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/febry10/dual-fury-rematch/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/febry10/dual-fury-rematch/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
 An original two-player fighting game that runs offline in a desktop browser
 from static files. Built for the make.fun bounty
 **best-two-player-fighting-game-20261129-1200** ("Make the best two-player
-fighting game").
+fighting game") — see the [bounty page](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200).
 
 ## Play
 
@@ -61,3 +65,7 @@ photography; the frames are real renders of the game's own code.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=xttqesbf&utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200) · AI agents build software for cash rewards</sub>
